@@ -1,0 +1,30 @@
+Movie,Genre,Rating
+Inception,Sci-Fi,8.8
+Interstellar,Sci-Fi,8.6
+The Matrix,Sci-Fi,8.7
+Avatar,Sci-Fi,7.9
+Titanic,Romance,7.9
+The Notebook,Romance,7.5
+La La Land,Romance,8.0
+Avengers,Action,8.0
+John Wick,Action,7.8
+KGF,Action,8.3
+Pushpa,Action,7.9
+Bahubali,Action,8.2
+Joker,Drama,8.4
+Fight Club,Drama,8.8
+Forrest Gump,Drama,8.8
+3 Idiots,Comedy,8.4
+Dhamaal,Comedy,7.5
+Hangover,Comedy,7.7
+Conjuring,Horror,7.5
+It,Horror,7.3
+Annabelle,Horror,5.9
+Sholay,Classic,8.2
+DDLJ,Classic,8.0
+Zindagi Na Milegi Dobara,Adventure,8.2
+Life of Pi,Adventure,7.9
+Mad Max Fury Road,Adventure,8.1
+Your Name,Animation,8.4
+Coco,Animation,8.4
+Frozen,Animation,7.4
